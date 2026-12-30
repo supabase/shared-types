@@ -1,6 +1,10 @@
 // eslint-disable-next-line import/prefer-default-export
 export const FgaPermissions = {
   USER: {
+    ORGANIZATION_GROUPS_READ: {
+      id: 'organization_groups_read',
+      title: 'Read user organization groups',
+    },
     ORGANIZATIONS_READ: {
       id: 'organizations_read',
       title: 'Read user organizations',
@@ -16,6 +20,56 @@ export const FgaPermissions = {
     SNIPPETS_READ: {
       id: 'snippets_read',
       title: 'Read user snippets',
+    },
+  },
+  ORGANIZATION_GROUP: {
+    ADMIN_READ: {
+      id: 'organization_group_admin_read',
+      title: 'Read organization group details',
+    },
+    ADMIN_WRITE: {
+      id: 'organization_group_admin_write',
+      title: 'Manage organization group details',
+    },
+    AUDIT_LOGS_READ: {
+      id: 'organization_group_audit_logs_read',
+      title: 'Read organization group audit logs',
+    },
+    BILLING_READ: {
+      id: 'organization_group_billing_read',
+      title: 'Read organization group billing',
+    },
+    CONFIGS_READ: {
+      id: 'organization_group_configs_read',
+      title: 'Read organization group configuration',
+    },
+    CONFIGS_WRITE: {
+      id: 'organization_group_configs_write',
+      title: 'Manage organization group configuration',
+    },
+    INVITATIONS_READ: {
+      id: 'organization_group_invitations_read',
+      title: 'Read organization group invitations',
+    },
+    INVITATIONS_WRITE: {
+      id: 'organization_group_invitations_write',
+      title: 'Manage organization group invitations',
+    },
+    ORGANIZATIONS_READ: {
+      id: 'organization_group_organizations_read',
+      title: 'Read organizations in the group',
+    },
+    ORGANIZATIONS_WRITE: {
+      id: 'organization_group_organizations_write',
+      title: 'Manage organizations in the group',
+    },
+    ROLES_READ: {
+      id: 'organization_group_roles_read',
+      title: 'Read organization group roles',
+    },
+    ROLES_WRITE: {
+      id: 'organization_group_roles_write',
+      title: 'Manage organization group roles',
     },
   },
   ORGANIZATION: {
